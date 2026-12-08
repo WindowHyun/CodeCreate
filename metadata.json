@@ -1,0 +1,6 @@
+{
+  "name": "Code 128 바코드 생성기",
+  "description": "ISO/IEC 15417 표준을 준수하는 고정밀 Code 128 바코드 생성, 일괄 제작 및 SVG/PNG 내보내기 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
